@@ -3,24 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alejandro Gómez Pérez">
+    <meta name="description" content="Formulario de contacto del Restaurante El Planton.">
+    <meta name="keywords" content="contacto, mensaje, restaurante">
     <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="../css/restaurant.css">
     <title>Contacto | Restaurante El Planton</title>
 </head>
-<body class="form-page restaurant-page">
+<body class="restaurant-page">
     <header class="form-header">
         <h1>Envíanos un mensaje</h1>
     </header>
 
-    <nav>
+    <nav class="restaurant-nav" aria-label="Navegacion de contacto">
         <a href="formularios-restaurante.html">Volver a formularios</a>
     </nav>
 
-    <main class="form-card">
+    <main class="restaurant-main form-card">
         <form>
             <fieldset>
                 <legend>Datos de contacto</legend>
-                <p>
+                <p class="form-actions">
                     <label for="nombre">Nombre:</label>
                     <input type="text" id="nombre" name="nombre" autocomplete="name" required>
                 </p>
@@ -48,7 +55,7 @@
         </form>
     </main>
 
-    <footer>
+    <footer class="restaurant-footer">
         <a href="iniciorestaurante.html">Volver al restaurante</a>
     </footer>
     <script>

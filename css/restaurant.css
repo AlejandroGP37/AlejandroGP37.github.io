@@ -1,0 +1,342 @@
+/* Reseteo global de margenes, rellenos y modelo de cajas. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Reseteo de enlaces y listas para controlar su presentacion. */
+a,
+ul,
+ol {
+    list-style-position: inside;
+}
+
+/* Estilos generales del cuerpo del restaurante. */
+body.restaurant-page,
+body.recipe-page,
+body.schedule-page,
+body.forms-menu-page {
+    min-height: 100vh;
+    padding: 1.25rem 1rem 2.5rem;
+    color: oklch(28% 0.035 35);
+    background-color: rgb(246, 239, 230);
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+}
+
+/* Contenedor principal con margen exterior, borde y relleno. */
+.restaurant-container,
+.recipe-layout,
+.schedule-layout,
+.forms-layout {
+    width: 100%;
+    max-width: 68rem;
+    margin: 1.5rem auto;
+    padding: 1.5em;
+    border: 0.125rem solid #d6c2ad;
+    border-radius: 0.75rem;
+    background-color: #fffdf9;
+}
+
+/* Encabezado centrado y destacado. */
+.site-header,
+.form-header,
+.schedule-header {
+    max-width: 68rem;
+    margin: 1.25rem auto;
+    padding: 1.5rem;
+    border: 0.125rem solid #9d5b35;
+    border-radius: 0.75rem;
+    background: #7c3f24;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+/* Titulo principal con fuente de Google Fonts. */
+.site-header h1,
+.form-header h1,
+.schedule-header h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 2.25rem;
+}
+
+/* Icono de Google Fonts alineado con el titulo. */
+.material-symbols-outlined {
+    margin-right: 0.35em;
+    vertical-align: middle;
+}
+
+/* Navegacion centrada y separada del contenido. */
+.restaurant-nav {
+    max-width: 68rem;
+    margin: 1rem auto;
+    padding: 0.75rem;
+    border: 0.0625rem solid #d6c2ad;
+    border-radius: 0.5rem;
+    background-color: #fffaf3;
+    text-align: center;
+}
+
+/* Enlaces del menu sin subrayado. */
+.restaurant-nav a,
+.restaurant-footer a,
+.restaurant-menu a,
+.download-link {
+    color: #7c3f24;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Cambio visual de los enlaces al pasar el raton. */
+.restaurant-nav a:hover,
+.restaurant-footer a:hover,
+.restaurant-menu a:hover,
+.download-link:hover {
+    color: rgb(157, 91, 53);
+}
+
+/* Contenedor principal centrado para las paginas normales. */
+.restaurant-main {
+    max-width: 68rem;
+    margin: 1.25rem auto;
+    padding: 1.5em;
+    border: 0.125rem solid #d6c2ad;
+    border-radius: 0.75rem;
+    background-color: #fffdf9;
+}
+
+/* Separacion de las secciones interiores. */
+.restaurant-section,
+.restaurant-aside,
+.recipe-section,
+.recipe-aside {
+    margin: 1rem 0;
+    padding: 1rem;
+    border: 0.0625rem solid oklch(88% 0.025 55);
+    border-radius: 0.5rem;
+    background-color: rgb(255, 250, 243);
+}
+
+/* Titulos y parrafos centrados. */
+.restaurant-main h2,
+.restaurant-main h3,
+.restaurant-main p,
+.recipe-layout h2,
+.recipe-layout h3,
+.recipe-layout p {
+    margin-bottom: 0.75rem;
+    text-align: center;
+}
+
+/* Imagenes centradas y adaptadas al contenedor. */
+.restaurant-image,
+.recipe-image {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+    border: 0.125rem solid #d6c2ad;
+    border-radius: 0.5rem;
+}
+
+/* Listas sin viñetas circulares. */
+.restaurant-list {
+    margin: 0.75rem 0;
+    padding-left: 1.25rem;
+    list-style-type: square;
+}
+
+/* Elementos de las listas con separacion. */
+.restaurant-list li {
+    margin: 0.45rem 0;
+}
+
+/* Lista de recetas presentada como menu. */
+.restaurant-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    list-style: none;
+    text-align: center;
+}
+
+/* Tarjetas de enlaces del menu. */
+.restaurant-menu li {
+    padding: 0.5rem;
+}
+
+/* Enlaces principales del menu de inicio. */
+.restaurant-menu a {
+    display: block;
+    margin: 0.25rem;
+    padding: 1rem;
+    border: 0.0625rem solid #d6c2ad;
+    border-radius: 0.5rem;
+    background-color: #fffaf3;
+}
+
+/* Respuesta visual al pasar sobre una tarjeta. */
+.restaurant-menu a:hover {
+    background-color: #9d5b35;
+    color: rgb(255, 255, 255);
+}
+
+/* Cabecera y pie del contenido por debajo del menu. */
+.restaurant-footer {
+    max-width: 68rem;
+    margin: 1.25rem auto;
+    padding: 1rem;
+    border: 0.0625rem solid #d6c2ad;
+    border-radius: 0.5rem;
+    background-color: #7c3f24;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+/* Enlaces claros dentro del pie. */
+.restaurant-footer a {
+    color: rgb(255, 255, 255);
+}
+
+/* Diseñno en dos columnas para las recetas. */
+.recipe-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.25rem;
+}
+
+/* Campos y botones de los formularios. */
+.form-card fieldset {
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border: 0.0625rem solid #d6c2ad;
+    border-radius: 0.5rem;
+    background-color: rgb(255, 250, 243);
+}
+
+/* Leyenda de los grupos de formulario. */
+.form-card legend {
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+    background: #9d5b35;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+/* Separacion vertical de los campos. */
+.form-card p {
+    margin: 0.65rem 0;
+}
+
+/* Etiquetas de los controles. */
+.form-card label {
+    color: #7c3f24;
+    font-weight: bold;
+}
+
+/* Controles de entrada con bordes consistentes. */
+.form-card input,
+.form-card select,
+.form-card textarea {
+    min-height: 2.25rem;
+    margin-top: 0.25rem;
+    padding: 0.5rem;
+    border: 0.0625rem solid #bda48d;
+    border-radius: 0.25rem;
+    font-family: inherit;
+}
+
+/* Area de texto adaptable. */
+.form-card textarea {
+    width: 100%;
+    resize: vertical;
+}
+
+/* Botones enviados y reiniciados. */
+.form-card button {
+    margin: 0.25rem;
+    padding: 0.65rem 1rem;
+    border: 0.0625rem solid #9d5b35;
+    border-radius: 0.375rem;
+    background-color: #fffaf3;
+    color: #7c3f24;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Boton principal de accion. */
+.form-card button[type="submit"] {
+    background-color: #9d5b35;
+    color: rgb(255, 255, 255);
+}
+
+/* Centrado de los botones finales. */
+.form-actions {
+    text-align: center;
+}
+
+/* Tabla semantica completa y centrada. */
+.schedule-table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* Bordes y relleno comunes de la tabla. */
+.schedule-table th,
+.schedule-table td {
+    padding: 0.75rem 0.5rem;
+    border: 0.0625rem solid #bda48d;
+}
+
+/* Cabecera marron de la tabla. */
+.schedule-table thead {
+    background-color: #7c3f24;
+    color: rgb(255, 255, 255);
+}
+
+/* Fila impar con un tono claro. */
+.schedule-table tbody tr:nth-child(odd) {
+    background-color: oklch(94% 0.025 55);
+}
+
+/* Fila par con un tono beige diferente. */
+.schedule-table tbody tr:nth-child(even) {
+    background-color: rgb(238, 217, 194);
+}
+
+/* Resaltado hover en las filas del horario. */
+.schedule-table tbody tr:hover {
+    background-color: #dcae78;
+    color: #4d2818;
+}
+
+/* Pie de la tabla destacado. */
+.schedule-table tfoot {
+    background-color: #f1dfcd;
+    font-weight: bold;
+}
+
+/* Pie de pagina centrado y consistente. */
+.schedule-footer {
+    margin-top: 1.25rem;
+    text-align: center;
+}
+
+/* Adaptacion para pantallas pequeñas. */
+@media (max-width: 700px) {
+    .recipe-layout,
+    .restaurant-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-table {
+        min-width: 34rem;
+    }
+
+    .schedule-layout {
+        overflow-x: auto;
+    }
+}

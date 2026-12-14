@@ -7,54 +7,49 @@
     <meta name="description" content="Restaurante El Planton: recetas caseras y horario de apertura.">
     <meta name="keywords" content="restaurante, recetas caseras, horario, apertura">
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="../css/restaurant.css">
     <title>Restaurante El Planton</title>
 </head>
-<body>
+<body class="restaurant-page">
 
-<header>
-    <h1>Restaurante El Planton</h1>
+<header class="site-header">
+    <h1><span class="material-symbols-outlined" aria-hidden="true">restaurant</span>Restaurante El Planton</h1>
     <p>Bienvenidos a nuestra web oficial de recetas caseras.</p>
 </header>
 
-<nav>
+<nav class="restaurant-nav" aria-label="Navegacion principal del restaurante">
     <a href="../index.html">Volver al inicio</a>
     <a href="#recetas">Menú de recetas</a>
     <a href="formularios-restaurante.html">Formularios</a>
 </nav>
 
-<main>
-    <section id="recetas">
+<main class="restaurant-main">
+    <section class="restaurant-section" id="recetas">
         <h2>Menú de Recetas</h2>
-
-        <article>
-            <h3>Tortilla de Patatas</h3>
-            <p><a href="recetatortilla1.html">Ver receta de tortilla de patatas</a></p>
-        </article>
-
-        <article>
-            <h3>Croquetas Caseras de Jamón</h3>
-            <p><a href="recetacroquetasjamon1.html">Ver receta de croquetas de jamón</a></p>
-        </article>
-
-        <article>
-            <h3>Costillas de Cerdo al Horno</h3>
-            <p><a href="costillasalhorno1.html">Ver receta de costillas al horno</a></p>
-        </article>
+        <ul class="restaurant-menu">
+            <li><a href="recetatortilla1.html">Tortilla de Patatas</a></li>
+            <li><a href="recetacroquetasjamon1.html">Croquetas Caseras de Jamón</a></li>
+            <li><a href="costillasalhorno1.html">Costillas de Cerdo al Horno</a></li>
+        </ul>
     </section>
 
-    <section id="horario">
+    <section class="restaurant-section" id="horario">
         <h2>Horario de apertura</h2>
         <p><a href="horario-restaurante.html">Ver horario</a></p>
     </section>
 
-    <aside>
+    <aside class="restaurant-aside">
         <h2>Nuestro Local</h2>
-        <img src="https://jardinsur-images.s3.eu-west-1.amazonaws.com/categories/cat-aboutus.webp" alt="Imagen del local del restaurante" width="500">
+        <img class="restaurant-image" src="https://jardinsur-images.s3.eu-west-1.amazonaws.com/categories/cat-aboutus.webp" alt="Imagen del local del restaurante" width="500">
     </aside>
 </main>
 
-<footer>
-    © 2026 Restaurante El Planton
+<footer class="restaurant-footer">
+    <p>&copy; 2026 Restaurante El Planton</p>
 </footer>
 
 </body>

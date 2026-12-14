@@ -2,23 +2,32 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alejandro Gómez Pérez">
+    <meta name="description" content="Receta de croquetas caseras de jamón del Restaurante El Planton.">
+    <meta name="keywords" content="croquetas, jamón, receta, restaurante">
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="../css/restaurant.css">
     <title>Croquetas Caseras de Jamón</title>
 </head>
-<body>
+<body class="recipe-page">
 
-<header>
-    <h1>Croquetas Caseras de Jamón Serrano</h1>
+<header class="site-header">
+    <h1><span class="material-symbols-outlined" aria-hidden="true">lunch_dining</span>Croquetas Caseras de Jamón Serrano</h1>
 </header>
 
-<nav>
+<nav class="restaurant-nav" aria-label="Navegacion de la receta">
     <a href="iniciorestaurante.html">&larr; Volver al Menú Principal</a>
 </nav>
 
-<main>
-    <section>
+<main class="recipe-layout">
+    <section class="recipe-section">
         <h2>Ingredientes</h2>
-        <ul>
+        <ul class="restaurant-list">
             <li>150 g de jamón serrano en taquitos finos</li>
             <li>100 g de mantequilla</li>
             <li>100 g de harina de trigo</li>
@@ -40,17 +49,17 @@
         </article>
     </section>
 
-    <aside>
+    <aside class="recipe-aside">
         <h2>Aspecto Final</h2>
-        <img src="https://jamonesvirgendelasnieves.com/wp-content/uploads/2025/04/croquetas-de-jamon.png" alt="Croquetas de jamón doradas y crujientes" width="400" height="340">
+        <img class="recipe-image" src="https://jamonesvirgendelasnieves.com/wp-content/uploads/2025/04/croquetas-de-jamon.png" alt="Croquetas de jamón doradas y crujientes" width="400" height="340">
         <h2>Descarga</h2>
         <p>Puedes descargar esta receta completa en PDF:</p>
-        <p><a href="Pdf/receta-croquetas-de-jamon.pdf" download="receta-croquetas-de-jamon.pdf">Descargar Receta en PDF</a></p>
+        <p><a class="download-link" href="Pdf/receta-croquetas-de-jamon.pdf" download="receta-croquetas-de-jamon.pdf">Descargar Receta en PDF</a></p>
     </aside>
 </main>
 
-<footer>
-    © 2026 Restaurante El Planton
+<footer class="restaurant-footer">
+    <p>&copy; 2026 Restaurante El Planton</p>
 </footer>
 
 </body>

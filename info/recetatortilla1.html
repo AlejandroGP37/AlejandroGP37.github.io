@@ -2,23 +2,32 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alejandro Gómez Pérez">
+    <meta name="description" content="Receta tradicional de tortilla de patatas del Restaurante El Planton.">
+    <meta name="keywords" content="tortilla, patatas, receta, restaurante">
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="../css/restaurant.css">
     <title>Tortilla de Patatas</title>
 </head>
-<body>
+<body class="recipe-page">
 
-<header>
-    <h1>Tortilla de Patatas Tradicional</h1>
+<header class="site-header">
+    <h1><span class="material-symbols-outlined" aria-hidden="true">skillet</span>Tortilla de Patatas Tradicional</h1>
 </header>
 
-<nav>
+<nav class="restaurant-nav" aria-label="Navegacion de la receta">
     <a href="iniciorestaurante.html">&larr; Volver al Menú Principal</a>
 </nav>
 
-<main>
-    <section>
+<main class="recipe-layout">
+    <section class="recipe-section">
         <h2>Ingredientes</h2>
-        <ul>
+        <ul class="restaurant-list">
             <li>4 patatas grandes</li>
             <li>6 huevos camperos</li>
             <li>1 cebolla mediana (opcional)</li>
@@ -38,17 +47,17 @@
         </article>
     </section>
 
-    <aside>
+    <aside class="recipe-aside">
         <h2>Aspecto Final</h2>
-        <img src="https://hips.hearstapps.com/hmg-prod/images/tortilla-de-patatas-para-airfryer-66d48cce13d0e.jpg?crop=0.590xw:0.888xh;0.388xw,0.112xh&resize=640:*" alt="Tortilla de patatas elaborada" width="450" height="325">
+        <img class="recipe-image" src="https://hips.hearstapps.com/hmg-prod/images/tortilla-de-patatas-para-airfryer-66d48cce13d0e.jpg?crop=0.590xw:0.888xh;0.388xw,0.112xh&resize=640:*" alt="Tortilla de patatas elaborada" width="450" height="325">
         <h2>Descarga</h2>
         <p>Puedes descargar esta receta completa para llevarla donde quieras:</p>
-        <p><a href="Pdf/receta-tortilla-de-patatas.pdf" download="receta-tortilla-de-patatas.pdf">Descargar Receta en PDF</a></p>
+        <p><a class="download-link" href="Pdf/receta-tortilla-de-patatas.pdf" download="receta-tortilla-de-patatas.pdf">Descargar Receta en PDF</a></p>
     </aside>
 </main>
 
-<footer>
-    © 2026 Restaurante El Planton
+<footer class="restaurant-footer">
+    <p>&copy; 2026 Restaurante El Planton</p>
 </footer>
 
 </body>

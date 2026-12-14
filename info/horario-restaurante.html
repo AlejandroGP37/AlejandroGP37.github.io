@@ -7,19 +7,24 @@
     <meta name="description" content="Horario de apertura de Restaurante El Planton, de lunes a domingo.">
     <meta name="keywords" content="horario, restaurante, apertura, cierre">
     <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="../css/restaurant.css">
     <title>Horario de Restaurante El Planton</title>
 </head>
-<body>
-    <header>
-        <h1>Horario de Restaurante El Planton</h1>
+<body class="schedule-page">
+    <header class="schedule-header">
+        <h1><span class="material-symbols-outlined" aria-hidden="true">schedule</span>Horario de Restaurante El Planton</h1>
     </header>
 
-    <nav>
+    <nav class="restaurant-nav" aria-label="Navegacion del horario">
         <a href="iniciorestaurante.html">Volver al restaurante</a>
     </nav>
 
-    <main>
-        <table border="1" cellpadding="8" cellspacing="0">
+    <main class="schedule-layout">
+        <table class="schedule-table">
             <caption>Horario de apertura, de lunes a domingo</caption>
             <thead>
                 <tr>
@@ -74,7 +79,7 @@
         </table>
     </main>
 
-    <footer>
+    <footer class="schedule-footer restaurant-footer">
         <p>&copy; 2026 Restaurante El Planton</p>
     </footer>
 </body>

@@ -3,22 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alejandro Gómez Pérez">
     <meta name="description" content="Elige un formulario de Restaurante El Planton.">
+    <meta name="keywords" content="formularios, reserva, contacto, restaurante">
     <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="../css/restaurant.css">
     <title>Formularios | Restaurante El Planton</title>
 </head>
-<body class="form-page forms-menu-page">
+<body class="forms-menu-page">
     <header class="form-header">
         <h1>Formularios</h1>
         <p>Elige el formulario que quieres abrir:</p>
     </header>
 
-    <nav>
+    <nav class="restaurant-nav" aria-label="Navegacion de formularios">
         <a href="iniciorestaurante.html">Volver al restaurante</a>
     </nav>
 
-    <main class="forms-menu">
+    <main class="forms-layout restaurant-menu">
         <section class="form-group activity-forms" aria-labelledby="actividad-formularios">
             <h2 id="actividad-formularios">Actividad 2</h2>
             <ul>
@@ -36,7 +42,7 @@
         </section>
     </main>
 
-    <footer>
+    <footer class="restaurant-footer">
         <p>&copy; 2026 Restaurante El Planton</p>
     </footer>
 </body>
