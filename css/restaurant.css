@@ -19,8 +19,8 @@ body.schedule-page,
 body.forms-menu-page {
     min-height: 100vh;
     padding: 1.25rem 1rem 2.5rem;
-    color: oklch(28% 0.035 35);
-    background-color: rgb(246, 239, 230);
+    color: oklch(28% 0.035 255);
+    background-color: rgb(238, 244, 250);
     font-family: "Poppins", sans-serif;
     font-size: 1rem;
 }
@@ -34,9 +34,9 @@ body.forms-menu-page {
     max-width: 68rem;
     margin: 1.5rem auto;
     padding: 1.5em;
-    border: 0.125rem solid #d6c2ad;
+    border: 0.125rem solid #cbd9e8;
     border-radius: 0.75rem;
-    background-color: #fffdf9;
+    background-color: #ffffff;
 }
 
 /* Encabezado centrado y destacado. */
@@ -46,9 +46,9 @@ body.forms-menu-page {
     max-width: 68rem;
     margin: 1.25rem auto;
     padding: 1.5rem;
-    border: 0.125rem solid #9d5b35;
+    border: 0.125rem solid #0074cd;
     border-radius: 0.75rem;
-    background: #7c3f24;
+    background: #00508b;
     color: rgb(255, 255, 255);
     text-align: center;
 }
@@ -72,9 +72,9 @@ body.forms-menu-page {
     max-width: 68rem;
     margin: 1rem auto;
     padding: 0.75rem;
-    border: 0.0625rem solid #d6c2ad;
+    border: 0.0625rem solid #cbd9e8;
     border-radius: 0.5rem;
-    background-color: #fffaf3;
+    background-color: #f5f9fd;
     text-align: center;
 }
 
@@ -83,7 +83,7 @@ body.forms-menu-page {
 .restaurant-footer a,
 .restaurant-menu a,
 .download-link {
-    color: #7c3f24;
+    color: #00508b;
     text-decoration: none;
     font-weight: bold;
 }
@@ -93,7 +93,7 @@ body.forms-menu-page {
 .restaurant-footer a:hover,
 .restaurant-menu a:hover,
 .download-link:hover {
-    color: rgb(157, 91, 53);
+    color: rgb(0, 116, 205);
 }
 
 /* Contenedor principal centrado para las paginas normales. */
@@ -101,9 +101,9 @@ body.forms-menu-page {
     max-width: 68rem;
     margin: 1.25rem auto;
     padding: 1.5em;
-    border: 0.125rem solid #d6c2ad;
+    border: 0.125rem solid #cbd9e8;
     border-radius: 0.75rem;
-    background-color: #fffdf9;
+    background-color: #ffffff;
 }
 
 /* Separacion de las secciones interiores. */
@@ -113,9 +113,9 @@ body.forms-menu-page {
 .recipe-aside {
     margin: 1rem 0;
     padding: 1rem;
-    border: 0.0625rem solid oklch(88% 0.025 55);
+    border: 0.0625rem solid oklch(88% 0.025 250);
     border-radius: 0.5rem;
-    background-color: rgb(255, 250, 243);
+    background-color: rgb(245, 249, 253);
 }
 
 /* Titulos y parrafos centrados. */
@@ -136,7 +136,7 @@ body.forms-menu-page {
     max-width: 100%;
     height: auto;
     margin: 1rem auto;
-    border: 0.125rem solid #d6c2ad;
+    border: 0.125rem solid #cbd9e8;
     border-radius: 0.5rem;
 }
 
@@ -171,14 +171,14 @@ body.forms-menu-page {
     display: block;
     margin: 0.25rem;
     padding: 1rem;
-    border: 0.0625rem solid #d6c2ad;
+    border: 0.0625rem solid #cbd9e8;
     border-radius: 0.5rem;
-    background-color: #fffaf3;
+    background-color: #f5f9fd;
 }
 
 /* Respuesta visual al pasar sobre una tarjeta. */
 .restaurant-menu a:hover {
-    background-color: #9d5b35;
+    background-color: #0074cd;
     color: rgb(255, 255, 255);
 }
 
@@ -187,9 +187,9 @@ body.forms-menu-page {
     max-width: 68rem;
     margin: 1.25rem auto;
     padding: 1rem;
-    border: 0.0625rem solid #d6c2ad;
+    border: 0.0625rem solid #cbd9e8;
     border-radius: 0.5rem;
-    background-color: #7c3f24;
+    background-color: #0074cd;
     color: rgb(255, 255, 255);
     text-align: center;
 }
@@ -210,16 +210,16 @@ body.forms-menu-page {
 .form-card fieldset {
     margin-bottom: 1rem;
     padding: 1rem;
-    border: 0.0625rem solid #d6c2ad;
+    border: 0.0625rem solid #cbd9e8;
     border-radius: 0.5rem;
-    background-color: rgb(255, 250, 243);
+    background-color: rgb(245, 249, 253);
 }
 
 /* Leyenda de los grupos de formulario. */
 .form-card legend {
     padding: 0.25rem 0.75rem;
     border-radius: 0.25rem;
-    background: #9d5b35;
+    background: #00508b;
     color: rgb(255, 255, 255);
     font-weight: bold;
 }
@@ -231,7 +231,7 @@ body.forms-menu-page {
 
 /* Etiquetas de los controles. */
 .form-card label {
-    color: #7c3f24;
+    color: #00508b;
     font-weight: bold;
 }
 
@@ -242,7 +242,7 @@ body.forms-menu-page {
     min-height: 2.25rem;
     margin-top: 0.25rem;
     padding: 0.5rem;
-    border: 0.0625rem solid #bda48d;
+    border: 0.0625rem solid #9eb4ca;
     border-radius: 0.25rem;
     font-family: inherit;
 }
@@ -257,17 +257,17 @@ body.forms-menu-page {
 .form-card button {
     margin: 0.25rem;
     padding: 0.65rem 1rem;
-    border: 0.0625rem solid #9d5b35;
+    border: 0.0625rem solid #0074cd;
     border-radius: 0.375rem;
-    background-color: #fffaf3;
-    color: #7c3f24;
+    background-color: #f5f9fd;
+    color: #00508b;
     cursor: pointer;
     font-weight: bold;
 }
 
 /* Boton principal de accion. */
 .form-card button[type="submit"] {
-    background-color: #9d5b35;
+    background-color: #0074cd;
     color: rgb(255, 255, 255);
 }
 
@@ -288,34 +288,34 @@ body.forms-menu-page {
 .schedule-table th,
 .schedule-table td {
     padding: 0.75rem 0.5rem;
-    border: 0.0625rem solid #bda48d;
+    border: 0.0625rem solid #9eb4ca;
 }
 
-/* Cabecera marron de la tabla. */
+/* Cabecera azul de la tabla. */
 .schedule-table thead {
-    background-color: #7c3f24;
+    background-color: #00508b;
     color: rgb(255, 255, 255);
 }
 
 /* Fila impar con un tono claro. */
 .schedule-table tbody tr:nth-child(odd) {
-    background-color: oklch(94% 0.025 55);
+    background-color: oklch(96% 0.02 250);
 }
 
 /* Fila par con un tono beige diferente. */
 .schedule-table tbody tr:nth-child(even) {
-    background-color: rgb(238, 217, 194);
+    background-color: rgb(220, 234, 247);
 }
 
 /* Resaltado hover en las filas del horario. */
 .schedule-table tbody tr:hover {
-    background-color: #dcae78;
-    color: #4d2818;
+    background-color: #91c8f2;
+    color: #003b68;
 }
 
 /* Pie de la tabla destacado. */
 .schedule-table tfoot {
-    background-color: #f1dfcd;
+    background-color: #d9eafb;
     font-weight: bold;
 }
 
